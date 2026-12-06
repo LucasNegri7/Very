@@ -2,7 +2,7 @@
 Uso:
     python buque_ascii.py
     python buque_ascii.py --modo pixels
-    python buque_ascii.py --mensagem "Eu te amo"
+    python buque_ascii.py --mensagem
     python buque_ascii.py --velocidade 0.8
 
 """
